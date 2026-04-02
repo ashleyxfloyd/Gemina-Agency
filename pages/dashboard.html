@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal | GEMINA</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">GEMINA</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="how-it-works.html">Process</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="legal.html">Legal</a></li>
+                <li><a href="dashboard.html" class="active">Portal</a></li>
+                <li><a href="contact.html" class="btn-nav">Inquire</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="dash-sidebar">
+            <div class="dash-profile">
+                <div class="dash-avatar">AK</div>
+                <h4>Aria Kim</h4>
+                <span>Premium Tier</span>
+            </div>
+            <ul class="dash-nav">
+                <li><a href="#" class="active" data-panel="overview"><span class="dash-nav-icon">&#9632;</span> Overview</a></li>
+                <li><a href="#" data-panel="contracts"><span class="dash-nav-icon">&#9997;</span> Contracts</a></li>
+                <li><a href="#" data-panel="earnings"><span class="dash-nav-icon">&#36;</span> Earnings</a></li>
+                <li><a href="#" data-panel="usage"><span class="dash-nav-icon">&#9670;</span> Usage</a></li>
+                <li><a href="#" data-panel="preferences"><span class="dash-nav-icon">&#9881;</span> Preferences</a></li>
+                <li><a href="#" data-panel="messages"><span class="dash-nav-icon">&#9993;</span> Messages</a></li>
+            </ul>
+        </aside>
+
+        <main class="dash-main">
+            <!-- Overview -->
+            <div class="dash-panel" id="overview">
+                <div class="dash-header">
+                    <h2>Overview</h2>
+                    <span style="color: var(--gray); font-size: 0.8rem; letter-spacing: 0.05em;">April 1, 2026</span>
+                </div>
+
+                <div class="dash-stats">
+                    <div class="dash-stat-card">
+                        <div class="label">Earnings YTD</div>
+                        <div class="value">$34,750</div>
+                        <div class="change positive">+23% vs prior year</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="label">Active Licenses</div>
+                        <div class="value">8</div>
+                        <div class="change positive">+2 this month</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="label">Pending Approval</div>
+                        <div class="value">3</div>
+                        <div class="change">Requires review</div>
+                    </div>
+                    <div class="dash-stat-card">
+                        <div class="label">Expiring Soon</div>
+                        <div class="value">2</div>
+                        <div class="change negative">Within 30 days</div>
+                    </div>
+                </div>
+
+                <div class="dash-section">
+                    <div class="dash-section-header">
+                        <h3>Active Contracts</h3>
+                        <a href="#" class="btn-link" style="font-size: 0.65rem;">View All</a>
+                    </div>
+                    <table class="dash-table">
+                        <thead>
+                            <tr>
+                                <th>Client</th>
+                                <th>Project</th>
+                                <th>License Period</th>
+                                <th>Earnings</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Luminos Beauty</strong></td>
+                                <td>Spring Campaign 2026</td>
+                                <td>Jan 15 &ndash; Apr 15, 2026</td>
+                                <td>$6,825</td>
+                                <td><span class="status-badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Verve Athletics</strong></td>
+                                <td>Product Catalog</td>
+                                <td>Feb 1 &ndash; Jul 31, 2026</td>
+                                <td>$4,550</td>
+                                <td><span class="status-badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Novatech Inc.</strong></td>
+                                <td>Corporate Rebrand</td>
+                                <td>Mar 1, 2026 &ndash; Mar 1, 2027</td>
+                                <td>$12,600</td>
+                                <td><span class="status-badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Elara Skincare</strong></td>
+                                <td>Social Media</td>
+                                <td>Mar 10 &ndash; Jun 10, 2026</td>
+                                <td>$3,900</td>
+                                <td><span class="status-badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Meridian Hotel</strong></td>
+                                <td>Hospitality Campaign</td>
+                                <td>Jan 1 &ndash; Apr 30, 2026</td>
+                                <td>$5,200</td>
+                                <td><span class="status-badge pending">Expiring</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dash-section">
+                    <div class="dash-section-header">
+                        <h3>Pending Approval</h3>
+                    </div>
+                    <table class="dash-table">
+                        <thead>
+                            <tr>
+                                <th>Client</th>
+                                <th>Type</th>
+                                <th>Duration</th>
+                                <th>Your Rate</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Prism Fashion</strong></td>
+                                <td>Editorial Lookbook</td>
+                                <td>90 Days</td>
+                                <td>$5,460</td>
+                                <td><button class="btn btn-sm btn-primary">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ZenFit App</strong></td>
+                                <td>Fitness Campaign</td>
+                                <td>30 Days</td>
+                                <td>$2,100</td>
+                                <td><button class="btn btn-sm btn-primary">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Aurora Cosmetics</strong></td>
+                                <td>Beauty (Exclusive)</td>
+                                <td>1 Year</td>
+                                <td>$22,400</td>
+                                <td><button class="btn btn-sm btn-primary">Review</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Earnings Chart -->
+                <div class="dash-section">
+                    <div class="dash-section-header">
+                        <h3>Earnings &mdash; Last 12 Months</h3>
+                    </div>
+                    <div style="padding: 2.5rem; display: flex; align-items: flex-end; gap: 6px; height: 200px;">
+                        <div style="flex:1; background: var(--silver); height: 30%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 45%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 35%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 55%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 50%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 65%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 60%;"></div>
+                        <div style="flex:1; background: var(--silver); height: 70%;"></div>
+                        <div style="flex:1; background: var(--light-gray); height: 75%;"></div>
+                        <div style="flex:1; background: var(--light-gray); height: 80%;"></div>
+                        <div style="flex:1; background: var(--gray); height: 85%;"></div>
+                        <div style="flex:1; background: var(--black); height: 95%;"></div>
+                    </div>
+                    <div style="padding: 0 2.5rem 1.5rem; display: flex; gap: 6px; font-size: 0.65rem; color: var(--light-gray); letter-spacing: 0.05em;">
+                        <span style="flex:1; text-align:center;">May</span>
+                        <span style="flex:1; text-align:center;">Jun</span>
+                        <span style="flex:1; text-align:center;">Jul</span>
+                        <span style="flex:1; text-align:center;">Aug</span>
+                        <span style="flex:1; text-align:center;">Sep</span>
+                        <span style="flex:1; text-align:center;">Oct</span>
+                        <span style="flex:1; text-align:center;">Nov</span>
+                        <span style="flex:1; text-align:center;">Dec</span>
+                        <span style="flex:1; text-align:center;">Jan</span>
+                        <span style="flex:1; text-align:center;">Feb</span>
+                        <span style="flex:1; text-align:center;">Mar</span>
+                        <span style="flex:1; text-align:center;">Apr</span>
+                    </div>
+                </div>
+
+                <!-- Usage -->
+                <div class="dash-section">
+                    <div class="dash-section-header">
+                        <h3>License Usage</h3>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <div style="margin-bottom: 2rem;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                                <span style="font-size: 0.875rem;">Luminos Beauty</span>
+                                <span style="font-size: 0.8rem; color: var(--accent);">68 / 90 days</span>
+                            </div>
+                            <div class="meter-bar"><div class="meter-fill warning" style="width: 75%;"></div></div>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                                <span style="font-size: 0.875rem;">Verve Athletics</span>
+                                <span style="font-size: 0.8rem; color: var(--gray);">59 / 181 days</span>
+                            </div>
+                            <div class="meter-bar"><div class="meter-fill" style="width: 33%;"></div></div>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                                <span style="font-size: 0.875rem;">Novatech Inc.</span>
+                                <span style="font-size: 0.8rem; color: var(--gray);">31 / 365 days</span>
+                            </div>
+                            <div class="meter-bar"><div class="meter-fill" style="width: 8%;"></div></div>
+                        </div>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                                <span style="font-size: 0.875rem;">Meridian Hotel</span>
+                                <span style="font-size: 0.8rem; color: #a85454;">91 / 120 days</span>
+                            </div>
+                            <div class="meter-bar"><div class="meter-fill danger" style="width: 76%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contracts Panel -->
+            <div class="dash-panel" id="contracts" style="display: none;">
+                <div class="dash-header"><h2>Contracts</h2></div>
+                <div class="dash-section">
+                    <table class="dash-table">
+                        <thead>
+                            <tr><th>Client</th><th>Type</th><th>Period</th><th>Value</th><th>Status</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Luminos Beauty</strong></td><td>90-Day</td><td>Jan 15 &ndash; Apr 15, 2026</td><td>$9,750</td><td><span class="status-badge active">Active</span></td></tr>
+                            <tr><td><strong>Verve Athletics</strong></td><td>90-Day + Video</td><td>Feb 1 &ndash; Jul 31, 2026</td><td>$6,500</td><td><span class="status-badge active">Active</span></td></tr>
+                            <tr><td><strong>Novatech Inc.</strong></td><td>Annual</td><td>Mar 1, 2026 &ndash; Mar 1, 2027</td><td>$18,000</td><td><span class="status-badge active">Active</span></td></tr>
+                            <tr><td><strong>Elara Skincare</strong></td><td>90-Day</td><td>Mar 10 &ndash; Jun 10, 2026</td><td>$5,571</td><td><span class="status-badge active">Active</span></td></tr>
+                            <tr><td><strong>Meridian Hotel</strong></td><td>90-Day + Print</td><td>Jan 1 &ndash; Apr 30, 2026</td><td>$7,429</td><td><span class="status-badge pending">Expiring</span></td></tr>
+                            <tr><td><strong>Bloom & Co.</strong></td><td>30-Day</td><td>Dec 1 &ndash; Dec 31, 2025</td><td>$2,500</td><td><span class="status-badge expired">Expired</span></td></tr>
+                            <tr><td><strong>Drift Magazine</strong></td><td>30-Day Editorial</td><td>Nov 15 &ndash; Dec 15, 2025</td><td>$3,200</td><td><span class="status-badge expired">Expired</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Earnings Panel -->
+            <div class="dash-panel" id="earnings" style="display: none;">
+                <div class="dash-header"><h2>Earnings</h2></div>
+                <div class="dash-stats" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="dash-stat-card"><div class="label">All Time</div><div class="value">$87,325</div></div>
+                    <div class="dash-stat-card"><div class="label">2026 YTD</div><div class="value">$34,750</div></div>
+                    <div class="dash-stat-card"><div class="label">Next Payment</div><div class="value">$8,420</div><div class="change">April 15, 2026</div></div>
+                </div>
+                <div class="dash-section">
+                    <div class="dash-section-header"><h3>Payment History</h3></div>
+                    <table class="dash-table">
+                        <thead><tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Mar 15, 2026</td><td>February earnings</td><td>$9,825</td><td><span class="status-badge active">Paid</span></td></tr>
+                            <tr><td>Feb 15, 2026</td><td>January earnings</td><td>$7,340</td><td><span class="status-badge active">Paid</span></td></tr>
+                            <tr><td>Jan 15, 2026</td><td>December earnings</td><td>$5,960</td><td><span class="status-badge active">Paid</span></td></tr>
+                            <tr><td>Dec 15, 2025</td><td>November earnings</td><td>$6,200</td><td><span class="status-badge active">Paid</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Usage Panel -->
+            <div class="dash-panel" id="usage" style="display: none;">
+                <div class="dash-header"><h2>Usage Tracking</h2></div>
+                <div class="dash-section">
+                    <div class="dash-section-header"><h3>Active Monitoring</h3></div>
+                    <table class="dash-table">
+                        <thead><tr><th>Client</th><th>Platform</th><th>Content</th><th>Remaining</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Luminos Beauty</strong></td><td>Instagram, Web</td><td>18 images</td><td>14 days</td><td><span class="status-badge active">Compliant</span></td></tr>
+                            <tr><td><strong>Verve Athletics</strong></td><td>Web, Amazon</td><td>42 images</td><td>122 days</td><td><span class="status-badge active">Compliant</span></td></tr>
+                            <tr><td><strong>Novatech</strong></td><td>All digital</td><td>25 images, 2 videos</td><td>334 days</td><td><span class="status-badge active">Compliant</span></td></tr>
+                            <tr><td><strong>Meridian Hotel</strong></td><td>Web, Print</td><td>30 images</td><td>29 days</td><td><span class="status-badge pending">Review</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="legal-callout" style="margin: 1.5rem;">
+                    <h4>Monitoring</h4>
+                    <p>Our compliance system scans for unauthorized use across the web. Detections trigger immediate notification to your agent.</p>
+                </div>
+            </div>
+
+            <!-- Preferences Panel -->
+            <div class="dash-panel" id="preferences" style="display: none;">
+                <div class="dash-header"><h2>Preferences</h2></div>
+                <div class="dash-section" style="padding: 2.5rem;">
+                    <h3 style="font-family: var(--sans); font-size: 0.95rem; font-weight: 500; margin-bottom: 1.5rem;">Content Restrictions</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div style="padding: 1.5rem; border: 1px solid var(--silver);">
+                            <strong style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent-dark);">Approved</strong>
+                            <ul style="margin-top: 1rem; padding-left: 1rem; color: var(--dark-gray); font-size: 0.9rem; line-height: 2;">
+                                <li>Fashion & Apparel</li>
+                                <li>Beauty & Skincare</li>
+                                <li>Fitness & Wellness</li>
+                                <li>Corporate & Professional</li>
+                                <li>Travel & Hospitality</li>
+                                <li>Technology</li>
+                                <li>Food & Beverage (non-alcohol)</li>
+                            </ul>
+                        </div>
+                        <div style="padding: 1.5rem; border: 1px solid var(--silver);">
+                            <strong style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; color: #8a5050;">Restricted</strong>
+                            <ul style="margin-top: 1rem; padding-left: 1rem; color: var(--dark-gray); font-size: 0.9rem; line-height: 2;">
+                                <li>Alcohol & Tobacco</li>
+                                <li>Political Campaigns</li>
+                                <li>Gambling</li>
+                                <li>Adult Content</li>
+                                <li>Firearms & Weapons</li>
+                                <li>Pharmaceutical (Rx)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div style="margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--silver);">
+                        <h3 style="font-family: var(--sans); font-size: 0.95rem; font-weight: 500; margin-bottom: 0.75rem;">Geographic Approvals</h3>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem;">North America, Europe, Japan, South Korea, Australia</p>
+                    </div>
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--silver);">
+                        <h3 style="font-family: var(--sans); font-size: 0.95rem; font-weight: 500; margin-bottom: 0.75rem;">Minimum Deal Threshold</h3>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem;">$2,000 per license</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages Panel -->
+            <div class="dash-panel" id="messages" style="display: none;">
+                <div class="dash-header"><h2>Messages</h2></div>
+                <div class="dash-section">
+                    <div style="padding: 2rem; border-bottom: 1px solid rgba(0,0,0,0.04);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                            <strong style="font-size: 0.9rem;">Sarah Chen <span style="color: var(--gray); font-weight: 400;">&mdash; Your Agent</span></strong>
+                            <span style="color: var(--light-gray); font-size: 0.75rem;">Today, 10:23 AM</span>
+                        </div>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem; line-height: 1.7;">Aurora Cosmetics improved their offer for the exclusive beauty campaign. Annual rate is now $22,400 (your share). I think this is strong &mdash; take a look in your pending approvals.</p>
+                    </div>
+                    <div style="padding: 2rem; border-bottom: 1px solid rgba(0,0,0,0.04);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                            <strong style="font-size: 0.9rem;">System</strong>
+                            <span style="color: var(--light-gray); font-size: 0.75rem;">Yesterday, 3:45 PM</span>
+                        </div>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem; line-height: 1.7;">Your license with Meridian Hotel Group expires in 29 days. No renewal request submitted. Your agent has been notified.</p>
+                    </div>
+                    <div style="padding: 2rem; border-bottom: 1px solid rgba(0,0,0,0.04);">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                            <strong style="font-size: 0.9rem;">Sarah Chen <span style="color: var(--gray); font-weight: 400;">&mdash; Your Agent</span></strong>
+                            <span style="color: var(--light-gray); font-size: 0.75rem;">Mar 28</span>
+                        </div>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem; line-height: 1.7;">Prism Fashion loved your portfolio. Formal request for a 90-day editorial lookbook submitted. Budget is $5,460 for you. Added to your pending approvals.</p>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                            <strong style="font-size: 0.9rem;">Compliance</strong>
+                            <span style="color: var(--light-gray); font-size: 0.75rem;">Mar 25</span>
+                        </div>
+                        <p style="color: var(--dark-gray); font-size: 0.9rem; line-height: 1.7;">Routine scan complete. All 8 active licenses compliant. No unauthorized use detected this period.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

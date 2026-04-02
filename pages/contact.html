@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | GEMINA</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">GEMINA</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="how-it-works.html">Process</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="legal.html">Legal</a></li>
+                <li><a href="dashboard.html">Portal</a></li>
+                <li><a href="contact.html" class="btn-nav active">Inquire</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <span class="eyebrow">Contact</span>
+            <h1>Get in <em>touch</em></h1>
+            <p>Whether you're talent ready to join or a brand looking to book, we'd like to hear from you.</p>
+        </div>
+    </section>
+
+    <section class="section-lg">
+        <div class="container">
+            <div class="form-grid">
+                <div>
+                    <span class="eyebrow">Inquiry</span>
+                    <h2 style="font-size: 2rem; margin-bottom: 2.5rem;">Tell us about <em>yourself</em></h2>
+
+                    <form data-form="contact">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="type">I am a...</label>
+                            <select id="type" name="type" required>
+                                <option value="">Select</option>
+                                <option value="model">Model seeking representation</option>
+                                <option value="client">Brand or agency</option>
+                                <option value="agent">Talent agent</option>
+                                <option value="press">Press or media</option>
+                                <option value="legal">Legal inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company (if applicable)</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your project, experience, or interest."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="portfolio">Portfolio URL (models)</label>
+                            <input type="url" id="portfolio" name="portfolio" placeholder="https://...">
+                        </div>
+
+                        <div class="form-group" style="margin-top: 1rem;">
+                            <label style="display: flex; align-items: flex-start; gap: 0.75rem; cursor: pointer; text-transform: none; letter-spacing: 0; font-size: 0.825rem; color: var(--gray);">
+                                <input type="checkbox" name="consent" required style="margin-top: 0.15rem; accent-color: var(--black);">
+                                <span>I agree to the <a href="legal.html#terms" style="text-decoration: underline;">Terms of Service</a> and <a href="legal.html#privacy" style="text-decoration: underline;">Privacy Policy</a>.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 1.5rem;">Submit Inquiry</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Model Applications</h3>
+                        <p>Our recruitment team reviews every application personally.</p>
+                        <div class="contact-detail">models@gemina.agency</div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Client Services</h3>
+                        <p>Project scoping and custom quotes for brands and agencies.</p>
+                        <div class="contact-detail">clients@gemina.agency</div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Legal</h3>
+                        <p>Contract questions, compliance, and our legal framework.</p>
+                        <div class="contact-detail">legal@gemina.agency</div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>General</h3>
+                        <p>Press, partnerships, and everything else.</p>
+                        <div class="contact-detail">hello@gemina.agency</div>
+                    </div>
+
+                    <div class="contact-card" style="background: var(--cream);">
+                        <h3>Headquarters</h3>
+                        <p style="line-height: 1.8;">Gemina Agency<br>
+                        110 Greene Street, Suite 800<br>
+                        New York, NY 10012</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--light-gray);">Los Angeles &bull; London &bull; Tokyo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gemina Agency. All rights reserved.</p>
+                <p>All AI content produced with explicit, informed consent.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
